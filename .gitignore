@@ -1,0 +1,22 @@
+# Secrets & credentials — NEVER commit these
+.env
+config/gmail_credentials.json
+config/gmail_token.json
+
+# Output & logs
+output/
+logs/*.csv
+logs/*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db

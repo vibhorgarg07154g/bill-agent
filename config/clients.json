@@ -1,0 +1,26 @@
+{
+  "clients": [
+    {
+      "name": "Client One",
+      "active": true,
+      "wrapper_email": {
+        "sender_email": "team@agency.com",
+        "subject_keyword": "Client Bills"
+      },
+      "vendors": [
+        {
+          "name": "Example Vendor",
+          "domain": "portal.vendor.com",
+          "username": "your_username",
+          "password": "your_password",
+          "login_url": "https://portal.vendor.com/login",
+          "username_selector": "#email",
+          "password_selector": "#password",
+          "submit_selector": "button[type=submit]",
+          "download_selector": "#download-invoice",
+          "wait_after_login_ms": 2000
+        }
+      ]
+    }
+  ]
+}
